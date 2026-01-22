@@ -1,0 +1,29 @@
+name: sos_algerie
+description: Application d'urgence pour l'Algérie
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # REMPLACE three_d_animated_button PAR :
+  animated_flip_counter: ^0.2.0  # Pour animations
+  simple_animations: ^5.0.0+2    # Pour effets 3D
+  cupertino_icons: ^1.0.8
+  permission_handler: ^12.0.1
+  geolocator: ^10.0.1
+  url_launcher: ^6.2.4
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/audio/
