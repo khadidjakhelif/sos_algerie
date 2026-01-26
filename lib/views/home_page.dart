@@ -3,29 +3,15 @@ import 'dart:ui';
 
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
+import 'package:sos_algerie/controllers/home_controller.dart';
+import 'package:sos_algerie/controllers/settings_controller.dart';
 
 import 'setting_page.dart';
 
-class SOSAlgerieApp extends StatelessWidget {
-  const SOSAlgerieApp({Key? key}) : super(key: key);
 
-  @override
-  Widget build(BuildContext context) {
-    return MaterialApp(
-      title: 'SOS Algérie',
-      debugShowCheckedModeBanner: false,
-      theme: ThemeData(
-        brightness: Brightness.dark,
-        scaffoldBackgroundColor: const Color(0xFF0a0505),
-        fontFamily: 'Lexend',
-      ),
-      home: const SOSHomePage(),
-    );
-  }
-}
 
 class SOSHomePage extends StatefulWidget {
-  const SOSHomePage({Key? key}) : super(key: key);
+  const SOSHomePage({Key? key, settingsController}) : super(key: key);
 
   @override
   State<SOSHomePage> createState() => _SOSHomePageState();

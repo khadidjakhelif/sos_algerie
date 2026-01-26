@@ -9,7 +9,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:sos_algerie/main.dart';
-import 'package:sos_algerie/pages/home_page.dart';
+import 'package:sos_algerie/views/home_page.dart';
 
 void main() {
   testWidgets('Counter increments smoke test', (WidgetTester tester) async {
